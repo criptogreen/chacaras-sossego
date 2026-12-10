@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18116670108"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','AW-18116670108');
+gtag('config','G-1KBD43RPBL');
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fazenda Sossego · Chácaras de recreio em Cabreúva/SP</title>
@@ -240,23 +248,15 @@ footer p+p{margin-top:6px}
 
 <script>
 // ===== CONFIGURAÇÃO DA MEDIÇÃO (preencher com os códigos do chat "CHACARAS SOSSEGO - GOOGLE ADS") =====
-var ADS_ID    = '';   // vazio de propósito: a conversão entra no Google Ads importando "clique_whatsapp" do GA4
-var ADS_LABEL = '';
+var ADS_ID    = 'AW-18116670108';        // tag do Google Ads (ESC GOOGLE ADS 10/12 08:00)
+var ADS_LABEL = '2raHCMHd9sgdEJzl2b5D';  // conversão "clique no WhatsApp"
 var GA4_ID    = 'G-1KBD43RPBL';   // GA4 "Casa de campo na montanha" (ESC GOOGLE ADS 07/12)
 // ======================================================================================================
 var WA_NUM = '5514991380946';
 var MSG = 'Olá! Vi a página das chácaras da Fazenda do Sossego (Cabreúva/SP) e quero saber mais';
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-(function(){
-  var ids = [ADS_ID, GA4_ID].filter(Boolean);
-  if (!ids.length) return;
-  var s = document.createElement('script'); s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ids[0];
-  document.head.appendChild(s);
-  gtag('js', new Date());
-  ids.forEach(function(id){ gtag('config', id); });
-})();
+// gtag.js (Google Ads + GA4) carregado no <head> (v9, ESC GOOGLE ADS 10/12 08:00)
 document.querySelectorAll('.js-wa').forEach(function(a){
   var lote = a.getAttribute('data-lote');
   var txt = MSG + (lote ? ' sobre o ' + lote + '.' : '.');
